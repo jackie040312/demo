@@ -16,13 +16,13 @@
         
         <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 
-        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link th:href="@{/css/bootstrap.min.css}" rel="stylesheet">
 
-        <link href="css/bootstrap-icons.css" rel="stylesheet">
+        <link th:href="@{/css/bootstrap-icons.css}" rel="stylesheet">
 
-        <link href="css/magnific-popup.css" rel="stylesheet">
+        <link th:href="@{/css/magnific-popup.css}" rel="stylesheet">
 
-        <link href="css/templatemo-first-portfolio-style.css" rel="stylesheet">
+        <link th:href="@{/css/templatemo-first-portfolio-style.css}" rel="stylesheet">
         
 <!--
 
@@ -176,7 +176,7 @@ https://templatemo.com/tm-578-first-portfolio
 
                         <div class="col-lg-5 col-12 position-relative">
                             <div class="hero-image-wrap"></div>
-                            <img src="images/portrait-happy-excited-man-holding-laptop-computer.png" class="hero-image img-fluid" alt="">
+                            <img th:src="@{/images/portrait-happy-excited-man-holding-laptop-computer.png}" class="hero-image img-fluid" alt="">
                         </div>
 
                     </div>
@@ -191,7 +191,7 @@ https://templatemo.com/tm-578-first-portfolio
                     <div class="row">
 
                         <div class="col-lg-6 col-12">
-                            <img src="images/couple-working-from-home-together-sofa.jpg" class="about-image img-fluid" alt="">
+                            <img th:src="@{/images/couple-working-from-home-together-sofa.jpg}" class="about-image img-fluid" alt="">
                         </div>
 
                         <div class="col-lg-6 col-12 mt-5 mt-lg-0">
@@ -258,7 +258,7 @@ https://templatemo.com/tm-578-first-portfolio
                                         <p class="featured-text">웹 구조 작성</p>
                                     </div>
 
-                                    <div class="col-lg-6 col-6 featured-border-start featured-border-bottom ps-5 py-2">
+                                    <div class="col-lg-6 col-6 featured-border-start featured-border-bottom ps-3 ps-sm-5 py-2">
                                         <strong class="featured-numbers">CSS</strong>
 
                                         <p class="featured-text">반응형 디자인</p>
@@ -270,7 +270,7 @@ https://templatemo.com/tm-578-first-portfolio
                                         <p class="featured-text">객체지향 학습</p>
                                     </div>
 
-                                    <div class="col-lg-6 col-6 featured-border-start ps-5 pt-4">
+                                    <div class="col-lg-6 col-6 featured-border-start ps-3 ps-sm-5 pt-4">
                                         <strong class="featured-numbers">Spring</strong>
 
                                         <p class="featured-text">웹 백엔드 학습</p>
@@ -289,27 +289,27 @@ https://templatemo.com/tm-578-first-portfolio
                     <div class="row align-items-center">
 
                         <div class="col-lg-12 col-12">
-                            <h3 class="text-center mb-5">Companies I've had worked</h3>
+                            <h3 class="text-center mb-5">템플릿 로고 예시</h3>
                         </div>
 
                         <div class="col-lg-2 col-4 ms-auto clients-item-height">
-                            <img src="images/clients/cachet.svg" class="clients-image img-fluid" alt="">
+                            <img th:src="@{/images/clients/cachet.svg}" class="clients-image img-fluid" alt="">
                         </div>
 
                         <div class="col-lg-2 col-4 clients-item-height">
-                            <img src="images/clients/guitar-center.svg" class="clients-image img-fluid" alt="">
+                            <img th:src="@{/images/clients/guitar-center.svg}" class="clients-image img-fluid" alt="">
                         </div>
 
                         <div class="col-lg-2 col-4 clients-item-height">
-                            <img src="images/clients/tokico.svg" class="clients-image img-fluid" alt="">
+                            <img th:src="@{/images/clients/tokico.svg}" class="clients-image img-fluid" alt="">
                         </div>
 
                         <div class="col-lg-2 col-4 clients-item-height">
-                            <img src="images/clients/shopify.svg" class="clients-image img-fluid" alt="">
+                            <img th:src="@{/images/clients/shopify.svg}" class="clients-image img-fluid" alt="">
                         </div>
 
                         <div class="col-lg-2 col-4 me-auto clients-item-height">
-                            <img src="images/clients/profil-rejser.svg" class="clients-image img-fluid" alt="">
+                            <img th:src="@{/images/clients/profil-rejser.svg}" class="clients-image img-fluid" alt="">
                         </div>
 
                     </div>
@@ -323,7 +323,7 @@ https://templatemo.com/tm-578-first-portfolio
 
                         <div class="col-lg-10 col-12 mx-auto">
                             <div class="section-title-wrap d-flex justify-content-center align-items-center mb-5">
-                                <img src="images/handshake-man-woman-after-signing-business-contract-closeup.jpg" class="avatar-image img-fluid" alt="">
+                                <img th:src="@{/images/handshake-man-woman-after-signing-business-contract-closeup.jpg}" class="avatar-image img-fluid" alt="">
 
                                 <h2 class="text-white ms-4 mb-0">기술 / 경험</h2>
                             </div>
@@ -425,9 +425,9 @@ https://templatemo.com/tm-578-first-portfolio
 
                         <div class="col-lg-8 col-md-8 col-12 ms-auto">
                             <div class="section-title-wrap d-flex justify-content-center align-items-center mb-4">
-                                <img src="images/white-desk-work-study-aesthetics.jpg" class="avatar-image img-fluid" alt="">
+                                <img th:src="@{/images/white-desk-work-study-aesthetics.jpg}" class="avatar-image img-fluid" alt="">
 
-                                <h2 class="text-white ms-4 mb-0">Projects</h2>
+                                <h2 class="text-white ms-4 mb-0">디자인 예시</h2>
                             </div>
                         </div>
 
@@ -441,8 +441,8 @@ https://templatemo.com/tm-578-first-portfolio
                                     <h3 class="projects-title">Zoik agency</h3>
                                 </div>
 
-                                <a href="images/projects/nikhil-KO4io-eCAXA-unsplash.jpg" class="popup-image">
-                                    <img src="images/projects/nikhil-KO4io-eCAXA-unsplash.jpg" class="projects-image img-fluid" alt="">
+                                <a th:href="@{/images/projects/nikhil-KO4io-eCAXA-unsplash.jpg}" class="popup-image">
+                                    <img th:src="@{/images/projects/nikhil-KO4io-eCAXA-unsplash.jpg}" class="projects-image img-fluid" alt="">
                                 </a>
                             </div>
                         </div>
@@ -455,8 +455,8 @@ https://templatemo.com/tm-578-first-portfolio
                                     <h3 class="projects-title">The Watch</h3>
                                 </div>
 
-                                <a href="images/projects/the-5th-IQYR7N67dhM-unsplash.jpg" class="popup-image">
-                                    <img src="images/projects/the-5th-IQYR7N67dhM-unsplash.jpg" class="projects-image img-fluid" alt="">
+                                <a th:href="@{/images/projects/the-5th-IQYR7N67dhM-unsplash.jpg}" class="popup-image">
+                                    <img th:src="@{/images/projects/the-5th-IQYR7N67dhM-unsplash.jpg}" class="projects-image img-fluid" alt="">
                                 </a>
                             </div>
                         </div>
@@ -469,8 +469,8 @@ https://templatemo.com/tm-578-first-portfolio
                                     <h3 class="projects-title">Polo</h3>
                                 </div>
 
-                                <a href="images/projects/true-agency-9Bjog5FZ-oc-unsplash.jpg" class="popup-image">
-                                    <img src="images/projects/true-agency-9Bjog5FZ-oc-unsplash.jpg" class="projects-image img-fluid" alt="">
+                                <a th:href="@{/images/projects/true-agency-9Bjog5FZ-oc-unsplash.jpg}" class="popup-image">
+                                    <img th:src="@{/images/projects/true-agency-9Bjog5FZ-oc-unsplash.jpg}" class="projects-image img-fluid" alt="">
                                 </a>
                             </div>
                         </div>
@@ -485,9 +485,9 @@ https://templatemo.com/tm-578-first-portfolio
 
                             <div class="col-lg-6 col-md-8 col-12">
                                 <div class="section-title-wrap d-flex justify-content-center align-items-center mb-5">
-                                    <img src="images/aerial-view-man-using-computer-laptop-wooden-table.jpg" class="avatar-image img-fluid" alt="">
+                                    <img th:src="@{/images/aerial-view-man-using-computer-laptop-wooden-table.jpg}" class="avatar-image img-fluid" alt="">
 
-                                    <h2 class="text-white ms-4 mb-0">Say Hi</h2>
+                                    <h2 class="text-white ms-4 mb-0">실습 기록</h2>
                                 </div>
                             </div>
 
@@ -495,70 +495,63 @@ https://templatemo.com/tm-578-first-portfolio
 
                             <div class="col-lg-3 col-md-6 col-12 pe-lg-0">
                                 <div class="contact-info contact-info-border-start d-flex flex-column">
-                                    <strong class="site-footer-title d-block mb-3">Services</strong>
+                                    <strong class="site-footer-title d-block mb-3">관심 기술</strong>
 
                                     <ul class="footer-menu">
-                                        <li class="footer-menu-item"><a href="#" class="footer-menu-link">Websites</a></li>
+                                        <li class="footer-menu-item"><a th:href="@{/detailed_web.html}" class="footer-menu-link">웹</a></li>
 
-                                        <li class="footer-menu-item"><a href="#" class="footer-menu-link">Branding</a></li>
+                                        <li class="footer-menu-item"><a th:href="@{/detailed_ai.html}" class="footer-menu-link">AI</a></li>
 
-                                        <li class="footer-menu-item"><a href="#" class="footer-menu-link">Ecommerce</a></li>
+                                        <li class="footer-menu-item"><a th:href="@{/detailed_security.html}" class="footer-menu-link">보안</a></li>
 
-                                        <li class="footer-menu-item"><a href="#" class="footer-menu-link">SEO</a></li>
+                                        <li class="footer-menu-item"><a th:href="@{/detailed_game.html}" class="footer-menu-link">게임</a></li>
                                     </ul>
 
-                                    <strong class="site-footer-title d-block mt-4 mb-3">Stay connected</strong>
+                                    <strong class="site-footer-title d-block mt-4 mb-3">GitHub</strong>
 
                                     <ul class="social-icon">
-                                        <li class="social-icon-item"><a href="https://twitter.com/minthu" class="social-icon-link bi-twitter"></a></li>
-
-                                        <li class="social-icon-item"><a href="#" class="social-icon-link bi-instagram"></a></li>
-
-                                        <li class="social-icon-item"><a href="#" class="social-icon-link bi-pinterest"></a></li>
-
-                                        <li class="social-icon-item"><a href="https://www.youtube.com/templatemo" class="social-icon-link bi-youtube"></a></li>
+                                        <li class="social-icon-item"><a href="https://github.com/jackie040312/demo" class="social-icon-link bi-github" aria-label="신동우 자바웹 실습 저장소"></a></li>
                                     </ul>
 
-                                    <strong class="site-footer-title d-block mt-4 mb-3">Start a project</strong>
+                                    <strong class="site-footer-title d-block mt-4 mb-3">학습 목표</strong>
 
-                                    <p class="mb-0">I’m available for freelance projects</p>
+                                    <p class="mb-0">Java와 Spring으로 웹 백엔드 개발을 공부하고 있습니다.</p>
                                 </div>
                             </div>
 
                             <div class="col-lg-3 col-md-6 col-12 ps-lg-0">
                                 <div class="contact-info d-flex flex-column">
-                                    <strong class="site-footer-title d-block mb-3">About</strong>
+                                    <strong class="site-footer-title d-block mb-3">소개</strong>
 
                                     <p class="mb-2">
-                                        Joshua is a professional web developer. Feel free to get in touch with me.
+                                        미디어소프트웨어 전공 신동우의 자바웹프로그래밍 실습 페이지입니다.
                               </p>
 
-                                    <strong class="site-footer-title d-block mt-4 mb-3">Email</strong>
+                                    <strong class="site-footer-title d-block mt-4 mb-3">실습 저장소</strong>
 
                                     <p>
-                                        <a href="mailto:hello@josh.design">
-                                            hello@josh.design
+                                        <a href="https://github.com/jackie040312/demo">
+                                            jackie040312/demo
                                         </a>
                                     </p>
 
-                                    <strong class="site-footer-title d-block mt-4 mb-3">Call</strong>
+                                    <strong class="site-footer-title d-block mt-4 mb-3">학번</strong>
 
                                     <p class="mb-0">
-                                        <a href="tel: 120-240-9600">
-                                            120-240-9600
-                                        </a>
+                                        20231145
                                     </p>
                                 </div>
                             </div>
 
                             <div class="col-lg-6 col-12 mt-5 mt-lg-0">
+                                <p>문의 폼 UI 실습입니다. 입력 내용은 DB에 저장되거나 이메일로 전송되지 않습니다.</p>
                                 <form action="#" method="get" class="custom-form contact-form" role="form">
                                     <div class="row">
                                         <div class="col-lg-6 col-md-6 col-12">
                                             <div class="form-floating">
                                                 <input type="text" name="name" id="name" class="form-control" placeholder="Name" required="">
                                                 
-                                                <label for="floatingInput">Name</label>
+                                                <label for="name">이름</label>
                                             </div>
                                         </div>
 
@@ -566,7 +559,7 @@ https://templatemo.com/tm-578-first-portfolio
                                             <div class="form-floating">
                                                 <input type="email" name="email" id="email" pattern="[^ @]*@[^ @]*" class="form-control" placeholder="Email address" required="">
                                                 
-                                                <label for="floatingInput">Email address</label>
+                                                <label for="email">이메일</label>
                                             </div>
                                         </div>
 
@@ -618,12 +611,12 @@ https://templatemo.com/tm-578-first-portfolio
                                             <div class="form-floating">
                                                 <textarea class="form-control" id="message" name="message" placeholder="Tell me about the project"></textarea>
                                                 
-                                                <label for="floatingTextarea">Tell me about the project</label>
+                                                <label for="message">내용</label>
                                             </div>
                                         </div>
 
                                         <div class="col-lg-3 col-12 ms-auto">
-                                            <button type="submit" class="form-control">Send</button>
+                                            <button type="submit" class="form-control">입력 확인</button>
                                         </div>
 
                                     </div>
@@ -644,7 +637,7 @@ https://templatemo.com/tm-578-first-portfolio
                     <div class="col-lg-12 col-12">
                         <div class="copyright-text-wrap">
                             <p class="mb-0">
-                                <span class="copyright-text">Copyright © 2036 <a href="#">First Portfolio</a> Company. All rights reserved.</span>
+                                <span class="copyright-text">© 2026 신동우 · 자바웹프로그래밍 실습</span>
                                 Design: 
                                 <a rel="sponsored" href="https://templatemo.com" target="_blank">TemplateMo</a>
                             </p>
@@ -656,13 +649,13 @@ https://templatemo.com/tm-578-first-portfolio
         </footer>
 
         <!-- JAVASCRIPT FILES -->
-        <script src="js/jquery.min.js"></script>
-        <script src="js/bootstrap.min.js"></script>
-        <script src="js/jquery.sticky.js"></script>
-        <script src="js/click-scroll.js"></script>
-        <script src="js/jquery.magnific-popup.min.js"></script>
-        <script src="js/magnific-popup-options.js"></script>
-        <script src="js/custom.js"></script>
+        <script th:src="@{/js/jquery.min.js}"></script>
+        <script th:src="@{/js/bootstrap.min.js}"></script>
+        <script th:src="@{/js/jquery.sticky.js}"></script>
+        <script th:src="@{/js/click-scroll.js}"></script>
+        <script th:src="@{/js/jquery.magnific-popup.min.js}"></script>
+        <script th:src="@{/js/magnific-popup-options.js}"></script>
+        <script th:src="@{/js/custom.js}"></script>
 
     </body>
 </html>

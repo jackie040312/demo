@@ -564,7 +564,19 @@ strong {
 }
 
 .profile-body p {
+  display: flex;
+  align-items: stretch;
   margin-bottom: 0;
+}
+
+.profile-body p > .profile-small-title {
+  flex: 0 0 140px;
+}
+
+.profile-body p > span:last-child {
+  align-self: center;
+  min-width: 0;
+  padding-right: 10px;
 }
 
 .profile-body p:nth-of-type(even) {
@@ -613,6 +625,7 @@ strong {
 
 .clients-image {
   display: block;
+  width: 100%;
   max-width: 100px;
   margin: auto;
   transition: all ease 0.2s;
@@ -1135,6 +1148,10 @@ strong {
 }
 
 @media screen and (max-width: 575px) {
+  .featured-numbers {
+    font-size: clamp(28px, 7vw, 40px);
+  }
+
   .navbar .container {
     margin-right: 12px;
     margin-left: 12px;

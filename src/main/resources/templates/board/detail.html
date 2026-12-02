@@ -51,9 +51,12 @@
                             <div class="progress mb-3" style="height: 8px">
                                 <div class="progress-bar" data-field="bar" th:style="|width: ${post.appliedCount * 100 / post.capacity}%|"></div>
                             </div>
-                            <form sec:authorize="isAuthenticated()" th:action="@{/cart/{id}(id=${post.id})}" method="post" class="m-0">
-                                <button type="submit" class="btn btn-primary btn-sm-custom" data-field="enroll-button" th:disabled="${post.full}"><i class="bi-basket me-1"></i>신청 바구니에 담기</button>
-                            </form>
+                            <div class="d-flex flex-wrap gap-2 align-items-center">
+                                <form sec:authorize="isAuthenticated()" th:action="@{/cart/{id}(id=${post.id})}" method="post" class="m-0">
+                                    <button type="submit" class="btn btn-primary btn-sm-custom" data-field="enroll-button" th:disabled="${post.full}"><i class="bi-basket me-1"></i>신청 바구니에 담기</button>
+                                </form>
+                                <a th:href="@{/rush.html(postIds=${post.id})}" class="btn btn-outline-primary btn-sm-custom"><i class="bi-lightning-charge me-1"></i>동시 신청 실험</a>
+                            </div>
                             <p sec:authorize="isAnonymous()" class="text-muted small mb-0"><a th:href="@{/login}">로그인</a>하면 신청할 수 있습니다.</p>
                         </div>
                     </div>

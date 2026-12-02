@@ -1,0 +1,5 @@
+# Copy this file to application-local.properties and enter your own local values.
+# The real application-local.properties file is ignored by Git.
+spring.datasource.username=root
+spring.datasource.password=CHANGE_ME
+app.security.remember-me-key=CHANGE_ME_TO_A_LONG_RANDOM_PRIVATE_KEY
